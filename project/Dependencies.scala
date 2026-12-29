@@ -9,7 +9,7 @@ object Dependencies {
     .exclude("com.datastax.cassandra", "cassandra-driver-core")
   val scassandra = "com.evolution" %% "scassandra-v4" % "5.9.0"
   // should match the cats-effect version coming transitively from scassandra
-  val `cats-effect-testkit` = "org.typelevel" %% "cats-effect-testkit" % "3.7.1"
+  val `cats-effect-testkit` = "org.typelevel" %% "cats-effect-testkit" % "3.7.2"
 
   object Logback {
     private val version = "1.6.10"
